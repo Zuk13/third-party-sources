@@ -1,0 +1,5 @@
+component	version	license	official_source	included_file	sha256
+Eigen	commit 1d8b82b0740839c0de7f1242a3585e3390ff5f33	MPL-2.0 and other original per-file terms retained in source	https://gitlab.com/libeigen/eigen/-/tree/1d8b82b0740839c0de7f1242a3585e3390ff5f33	sources/eigen-source.zip	6a60d76351f97132669daeeb721d6bf14b008101883ad2d687a3201c5c461eb0
+certifi	2024.8.30	MPL-2.0; original LICENSE retained	https://pypi.org/project/certifi/2024.8.30/	sources/certifi-2024.8.30.tar.gz	bec941d2aa8195e248a60b31ff9f0558284cf01a52591ceda73ea9afffd69fd9
+more-itertools	9.1.0	MIT	https://github.com/more-itertools/more-itertools/tree/v9.1.0	MIT-notice-supplement/more-itertools-9.1.0-LICENSE.txt	09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46
+platformdirs	2.6.2	MIT	https://github.com/platformdirs/platformdirs/tree/2.6.2	MIT-notice-supplement/platformdirs-2.6.2-LICENSE.txt	29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6
